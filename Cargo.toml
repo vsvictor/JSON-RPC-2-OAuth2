@@ -105,7 +105,7 @@ tokio = { version = "1", features = ["net", "rt", "sync"] }
 tokio-util = { version = "0.7", features = ["compat"], optional = true }
 url = "2"
 uuid = { version = "1", features = ["v4"] }
-json-rpc-2-server = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "eb0afcc5b6789bc60a79405d04d593f486a04c09" }
+json-rpc-2-server = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "7f559c6f01c7fa2db070fda09e4597ff016371cf" }
 
 [workspace]
 members = ["macros"]
